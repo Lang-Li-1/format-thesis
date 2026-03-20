@@ -1,0 +1,76 @@
+{
+  "page": {
+    "top_margin_cm": 2.54,
+    "bottom_margin_cm": 2.54,
+    "left_margin_cm": 3.17,
+    "right_margin_cm": 3.17
+  },
+  "font_size": {
+    "三号": 16,
+    "小三号": 15,
+    "四号": 14,
+    "小四号": 12,
+    "五号": 10.5,
+    "小五号": 9
+  },
+  "content_width_cm": 14.66,
+  "toc_right_tab_cm": 16,
+  "heading_styles": {
+    "chapter": {
+      "cn_font": "黑体",
+      "en_font": "Times New Roman",
+      "size": "三号",
+      "bold": true,
+      "alignment": "center",
+      "space_before_pt": 24,
+      "space_after_pt": 18,
+      "page_break_before": true
+    },
+    "section": {
+      "cn_font": "黑体",
+      "en_font": "Times New Roman",
+      "size": "小四号",
+      "bold": true,
+      "alignment": "left",
+      "space_before_pt": 6,
+      "space_after_pt": 6
+    },
+    "subsection": {
+      "cn_font": "黑体",
+      "en_font": "Times New Roman",
+      "size": "小四号",
+      "bold": false,
+      "alignment": "left",
+      "space_before_pt": 6,
+      "space_after_pt": 6
+    }
+  },
+  "body_style": {
+    "cn_font": "宋体",
+    "en_font": "Times New Roman",
+    "size": "小四号",
+    "bold": false,
+    "line_spacing": 1.5,
+    "first_line_indent_pt": 24
+  },
+  "figure_caption_style": {
+    "cn_font": "宋体",
+    "en_font": "Times New Roman",
+    "size": "五号",
+    "bold": false,
+    "alignment": "center"
+  },
+  "table_caption_style": {
+    "cn_font": "黑体",
+    "en_font": "Times New Roman",
+    "size": "五号",
+    "bold": true,
+    "alignment": "center"
+  },
+  "table_style": {
+    "header_cn_font": "黑体",
+    "body_cn_font": "宋体",
+    "en_font": "Times New Roman",
+    "size": "五号"
+  }
+}

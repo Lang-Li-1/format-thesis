@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "format-thesis"
+version = "1.0.0"
+description = "中国高校毕业论文 Word (.docx) 一键排版工具"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+dependencies = [
+    "python-docx>=0.8.11",
+    "lxml>=4.9.0",
+]
+
+[project.scripts]
+format-thesis = "thesis_formatter:main"

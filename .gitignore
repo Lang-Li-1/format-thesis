@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.docx
+!examples/*.docx
+.DS_Store
+*.tmp
+*_backup.docx
+.venv/
+venv/

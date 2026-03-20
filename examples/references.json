@@ -1,0 +1,24 @@
+{
+  "references": [
+    "[1]  张三, 李四. 基于深度学习的文本分类方法研究[J]. 计算机学报, 2023, 46(1): 100-115.",
+    "[2]  SMITH J, DOE A. A survey of natural language processing techniques[J]. Journal of AI Research, 2022, 73: 1-50.",
+    "[3]  王五. 机器学习在医疗领域的应用综述[J]. 软件学报, 2024, 35(2): 200-220."
+  ],
+  "citations": [
+    {
+      "paragraph": 10,
+      "reference": 1,
+      "reason": "引用张三关于深度学习的研究"
+    },
+    {
+      "paragraph": 15,
+      "reference": 2,
+      "reason": "引用 NLP 技术综述"
+    },
+    {
+      "paragraph": 25,
+      "reference": 3,
+      "reason": "引用医疗 ML 综述"
+    }
+  ]
+}
